@@ -20,7 +20,10 @@ what the rest of this guide assumes. The important pieces are:
 - **`assets/`** — required since v12.0 (contains the smart converter `xtract.js`)
 - **`index.html`** — redirect so the clean root URL works (recommended)
 - **`version.json`** — drives the "update available" notice (required)
-- **`lib/`** — lets the app work even if the CDN is blocked (recommended)
+- **`lib/`** — required for **Remove Background → Photo mode** (since v16.0 it holds the AI
+  runtime `lib/ort/` and model `lib/rmbg/`, ~60 MB in files of ≤15 MB each); also lets the app
+  work if a CDN is blocked. If GitHub's upload page struggles with it all at once, upload
+  `lib/rmbg` in a second batch — every file is under GitHub's 25 MB web-upload limit.
 - **`CHANGELOG.md`**, **`README.md`**, **`docs/`** — nice to have
 
 The `engine/` folder is an *optional* offline Power Pack for offices; harmless

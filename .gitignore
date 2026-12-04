@@ -1,0 +1,23 @@
+# Python build junk
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / test scratch
+node_modules/
+package-lock.json
+/tmp/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Never commit client documents or converted outputs (this repo is PUBLIC)
+*.xlsx
+*.docx
+/uploads/
+/private/
+# (test corpus PDFs under engine/tests/corpus are synthetic and allowed)
