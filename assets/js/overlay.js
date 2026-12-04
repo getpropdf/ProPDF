@@ -795,6 +795,18 @@
     };
 
     refreshLib(); refreshSide();
+
+    // PNGs sent from "Remove Background" -> straight into this library
+    var inbox = root.ProPDFOverlayInbox || [];
+    root.ProPDFOverlayInbox = [];
+    inbox.forEach(function (it) {
+      var im = new Image();
+      im.onload = function () {
+        addAsset({ kind: "image", name: it.name, url: it.url, bytes: dataUrlToBytes(it.url), isPng: true,
+                   aspect: im.naturalHeight / Math.max(1, im.naturalWidth) });
+      };
+      im.src = it.url;
+    });
   }
 
   /* geometry: displayed (u,v in 0..1, top-left origin, after page /Rotate R)

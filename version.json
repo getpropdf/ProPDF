@@ -1,5 +1,5 @@
 {
-  "version": "v15.0",
-  "notes": "New Sign / Stamp / Overlay editor: unlimited stamps, signatures, logos and text on any pages \u2014 move, resize, rotate, layers, copy-paste between pages, undo. PDF\u2192Excel now works for ANY document: multi-line entries stay in one cell, table borders are read directly, two-sided accounts (P&L, Balance Sheet) come out Dr | Cr side by side.",
+  "version": "v16.0",
+  "notes": "New: Remove Background (Image Tools). Stamps & signatures: paper becomes fully transparent, ink stays crisp in its true colour, upscaled for sharp edges. Photos of people & objects: local AI model (RMBG-1.4). Pick-background eyedropper, Keep/Erase brush, one-click send to Sign / Stamp.",
   "analytics": ""
 }

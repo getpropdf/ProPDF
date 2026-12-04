@@ -1,5 +1,45 @@
 # Changelog
 
+## v16.0 — Remove Background (December 2026)
+
+New tool under **Image Tools → Remove Background**: make a transparent PNG of a
+stamp, signature, logo or photo — processed entirely on your computer.
+
+**Stamps & signatures (and any ink on paper)** — built specifically so the
+result works as an overlay on documents:
+- Paper becomes **100% transparent** (verified on your stamp and signature:
+  0.00% of paper pixels left), so the document text shows through everywhere
+  except under the ink.
+- Ink keeps its **true colour and full strength** — no washed-out, half-
+  transparent strokes. The paper colour is measured locally, so yellowed paper,
+  shadows and uneven phone lighting are handled.
+- **Crisp at any size**: small scans are upscaled (your 152 px stamp → 1216 px)
+  and every edge is placed where the ink falls to half its strength, so stroke
+  thickness matches the original.
+- Clean colour: the distinct inks are detected (e.g. a red stamp with a blue
+  signature over it) and JPEG colour noise is removed without recolouring a
+  second ink. Hairline pen strokes are detected and kept dark and slim.
+- Options: ink strength, edge softness, natural / exact / single colour (with
+  presets), intensity, output size (auto HD, 1×–8×).
+
+**Photos (people, objects)** — a local AI model (BRIA RMBG-1.4) runs in your
+browser; the mask is refined against the full-resolution photo and background
+colour is removed from edges, so hair and fur have no halo. The model (44 MB,
+in five parts) and its runtime ship inside ProPDF's `lib` folder: first use
+loads them once, after that they're cached. Model licence: free for
+non-commercial use (see `lib/rmbg/README.md`).
+
+**Fine-tune**: Auto-detects stamp/signature vs photo (switchable); click the
+original to pick the paper / background colour; **Pick background colour**
+mode for plain-backdrop product shots; **Keep / Erase brush** with size;
+preview on transparent / white / dark / **on a document**; Download PNG or
+**Use in Sign / Stamp** (drops it straight into that editor's library).
+
+**Verified in real Chrome**: tool opens, auto-detects, processes, brushes,
+single-colour, send-to-Sign/Stamp, pick mode and photo AI (loaded from ProPDF's
+own files) all work; all 22 tools open without errors. `server.py` now sets
+correct file types for the AI runtime on Windows.
+
 ## v15.0 — Sign/Stamp editor + PDF→Excel for any document (October 2026)
 
 ### New: Sign / Stamp / Overlay editor (replaces the single-overlay tool)

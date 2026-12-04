@@ -9,6 +9,9 @@ class H(http.server.SimpleHTTPRequestHandler):
         self.send_header('Pragma', 'no-cache')
         super().end_headers()
     def log_message(self, *a): pass
+# explicit types: Windows' registry can map .js/.mjs wrongly, which blocks the AI module
+H.extensions_map.update({'.js': 'text/javascript', '.mjs': 'text/javascript', '.wasm': 'application/wasm',
+                         '.onnx': 'application/octet-stream', '.json': 'application/json', '.css': 'text/css'})
 threading.Timer(1.2, lambda: webbrowser.open('http://localhost:%d/index.html' % PORT)).start()
 print('ProPDF is running at  http://localhost:%d' % PORT)
 print('Keep this window open while using ProPDF. Close it to stop.')
