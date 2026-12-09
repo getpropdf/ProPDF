@@ -13,9 +13,8 @@ with the same files and produced the same results.
 - Emoji replaced by one consistent outline icon set, colour-coded by tool group.
 - Cleaner, flatter cards and panels; refined light and dark themes (dark follows your
   system setting on first visit).
-- Firm identity in the header and footer: Kothari Jain & Associates, Chartered
-  Accountants, FRN 113041W, prepared by CA Shubham Kothari. A slot for the official
-  CA India logo appears automatically once `assets/img/ca-india-logo.png` is added.
+- Firm identity in the header and footer: the official CA India logo with Kothari Jain &
+  Associates, Chartered Accountants; prepared by CA Shubham Kothari, with phone and email.
 
 **Easier to use**
 - Every tool has its own link (e.g. `…/ProPDF.html#/pdf2excel`) — the browser and phone

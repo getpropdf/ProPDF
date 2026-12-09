@@ -9,7 +9,7 @@ ProPDF is a free, private PDF toolkit from Kothari Jain & Associates, Chartered 
 | Element | Definition |
 | --- | --- |
 | Product name | ProPDF (one word, capital P, capital PDF; never "Pro PDF" or "PROPDF") |
-| Owner and sign-off | Kothari Jain & Associates, Chartered Accountants, FRN 113041W. Prepared by CA Shubham Kothari |
+| Owner and sign-off | Kothari Jain & Associates, Chartered Accountants. Prepared by CA Shubham Kothari · +91 90963 16155 · info.kotharijain@gmail.com |
 | Audience | Chartered Accountants, advocates, consultants, SMEs and their staff in India |
 | Promise | Every PDF tool your office needs. Nothing leaves your computer. |
 | Proof points | Works offline · Files never uploaded · DPDP-aligned · Free |
@@ -27,7 +27,7 @@ The ProPDF mark is a white document with a folded corner and a bold blue "P", on
 | Mark | App icon, favicon, social avatar, header | Rounded square, corner radius 25% of width; gradient #2563EB → #4338CA |
 | Wordmark | Next to the mark | "Pro" in text colour, "PDF" in Pro Blue; Plus Jakarta Sans ExtraBold, letter-spacing −2.5% |
 | Horizontal lockup | Header, documents, presentations | Mark + wordmark, gap = 28% of mark width; sub-line "by Kothari Jain & Associates" |
-| Firm lockup | Footer, letters, reports | Official CA India logo + "Kothari Jain & Associates / Chartered Accountants · FRN 113041W" |
+| Firm lockup | Footer, letters, reports | Official CA India logo + "Kothari Jain & Associates / Chartered Accountants", then "Prepared by CA Shubham Kothari", phone and email |
 
 - Clear space: one quarter of the mark's width on every side.
 - Minimum size: 24 px on screen (16 px favicons only); 8 mm in print.
@@ -43,7 +43,8 @@ The CA India logo belongs to ICAI and is used only as the firm's identity, never
 - Same height as the firm-name block beside it; never larger than the ProPDF mark on the same screen.
 - Do not crop, recolour, animate, outline or combine it with other graphics.
 - Check each new public use against ICAI's current CA logo and advertisement guidelines.
-- File: `assets/img/ca-india-logo.png` — the site shows it automatically once the file exists.
+- File: `assets/img/ca-india-logo.png` (official file supplied by the firm, scaled to 192 px high, proportions unchanged).
+- The site does not show the firm registration number (FRN); firm details on the site are limited to name, "Chartered Accountants", CA Shubham Kothari, phone and email.
 
 ## Colour ("Pro Blue")
 
@@ -110,7 +111,7 @@ Plain, specific, calm — a capable colleague. Approved tagline: *Every PDF tool
 
 Avoid: best, No. 1, guaranteed, 100% accurate, AI magic, cheapest, certified, comparisons naming other firms or products.
 
-Professional-conduct guardrails: describe the tool, never solicit professional work (no "hire us", fees, client counts or testimonials); firm details stay factual; say "DPDP-aligned", never "DPDP-compliant/certified"; only accuracy claims the tool can show.
+Professional-conduct guardrails: describe the tool, never solicit professional work (no "hire us", fees, client counts or testimonials); firm details stay factual (name, CA Shubham Kothari, phone, email — no FRN on the site); say "DPDP-aligned", never "DPDP-compliant/certified"; only accuracy claims the tool can show.
 
 ## Do's, don'ts and new tools
 
