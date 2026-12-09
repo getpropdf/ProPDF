@@ -79,7 +79,7 @@ correct file types for the AI runtime on Windows.
   text boxes — e.g. one firm stamp plus two partner signatures — on **any pages**.
 - Every element is independent: drag to move, corner handles to resize, top
   handle to rotate (Shift = 15° steps), opacity, delete.
-- Layers panel per page (like iLovePDF's right panel): reorder front/back,
+- Layers panel per page: reorder front/back,
   duplicate, rename, delete.
 - **Copy / Paste** between pages (Ctrl+C / Ctrl+V), Duplicate (Ctrl+D),
   **Copy to pages…** (all / other / odd / even / specific pages), and
@@ -117,15 +117,15 @@ statements with 3–4 line narrations, T-format P&L, P&L + Appropriation on one
 page, Balance Sheet, ledger, broker capital-gains, Form 26AS-style, invoice):
 **9/9 exact, every entry in consecutive rows**. Regression: real Axis statement
 428/428 with totals to the paisa and 100% balance continuity; real MF statement
-matches PDF24's 10 columns; synthetic statements unchanged. 120-page statement
+comes out as a clean 10-column table; synthetic statements unchanged. 120-page statement
 analysed in ~5 seconds in the browser. All tests run through the real UI.
 
-## v14.0 — Every table to PDF24 quality, not just statements (July 2026)
+## v14.0 — Clean tables for every document, not just statements (July 2026)
 
 Tested against a real mutual-fund capital-gains statement (JSP Wealth /
-CAMS-style) and PDF24's conversion of the same file. Earlier versions nailed
-bank statements but dumped this into 2 messy columns; now it produces the same
-clean 10-column table PDF24 does — Date, Transaction Nature, Amount, Price,
+CAMS-style). Earlier versions nailed
+bank statements but dumped this into 2 messy columns; now it produces a
+clean 10-column table — Date, Transaction Nature, Amount, Price,
 Units, Balance Units, Stamp Duty, TDS Amount, STT, Total Amount — with every
 value in the right cell.
 
@@ -148,12 +148,11 @@ still 428/428 rows, totals exact, 100% balance-continuity; synthetic corpus
 99.6/100; the browser pipeline passes the same tests end-to-end through real
 pdf.js; page-load smoke test clean.
 
-## v13.0 — Real-statement rebuild, benchmarked against PDF24's output (July 2026)
+## v13.0 — Real-statement rebuild, tested on a real bank statement (July 2026)
 
-Tested directly against a real 15-page Axis Bank statement (428 transactions)
-and PDF24's conversion of the same file. Result on that file: 428/428
-transactions, one clean row each, every total exact to the paisa
-(Dr 11,13,124.52 / Cr 11,90,645.40 / closing 2,80,643.50), 100%
+Tested directly against a real 15-page Axis Bank statement (428 transactions).
+Result on that file: 428/428
+transactions, one clean row each, every total exact to the paisa, 100%
 balance-continuity, zero rows flagged.
 
 **Fixed (the "entry split across 2 rows" defect):** Axis-style statements
@@ -168,7 +167,7 @@ scanned the top rows, which silently degraded output to generic mode).
 Cheque numbers bleeding into the date column no longer destroy rows — a
 leading date is recognised and the remainder moved to the Ref column.
 
-**New (PDF24-grade neatness in the browser):** the web app now writes a
+**New (professional-grade neatness in the browser):** the web app now writes a
 properly styled workbook — bordered table, blue header row, frozen header,
 Indian number formatting, red-highlighted rows needing review — via its own
 OOXML writer (SheetJS community edition cannot write styles). The account-
@@ -183,8 +182,7 @@ mean 99.6/100; page-load smoke test with zero JS errors.
 
 ## v12.0 — Smart converter in the browser + web-ready (July 2026)
 
-Driven by a real bank statement that converted badly in v11.0 while PDF24
-handled it: the columns drifted from page 2 onward. Root cause found, fixed,
+Driven by a real bank statement that converted badly in v11.0: the columns drifted from page 2 onward. Root cause found, fixed,
 and regression-tested — and the whole flagship pipeline now also runs
 **directly in the browser**, so the GitHub Pages link needs no installation.
 
@@ -215,8 +213,8 @@ simulated GitHub Pages URL with zero JS errors.
 
 ## v11.0 — ProPDF Engine (July 2026)
 
-The largest engineering iteration so far, benchmarked against PDF24's tool
-catalogue. Adds an optional **local** Python engine (127.0.0.1 only) that the
+The largest engineering iteration so far, benchmarked against the tool range
+of leading PDF suites. Adds an optional **local** Python engine (127.0.0.1 only) that the
 browser app auto-detects.
 
 **Rebuilt:** PDF→Excel — document classification → multi-engine table

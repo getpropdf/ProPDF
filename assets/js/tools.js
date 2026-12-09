@@ -1445,7 +1445,7 @@
     if (!words || !words.length) return [];
     // Preferred path: true lattice grid from BOTH ruled-line directions.
     // Rows come from horizontal lines (so multi-line records stay in ONE row),
-    // columns from vertical lines — exactly how iLovePDF/Camelot read ruled tables.
+    // columns from vertical lines — the standard way to read ruled tables.
     if (vlines && vlines.length >= 3 && hlines && hlines.length >= 3) {
       var lat = buildLattice(words, vlines, hlines);
       if (lat.length) return lat;
