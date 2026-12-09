@@ -1,5 +1,8 @@
 # Changelog
 
+All notable changes to ProPDF, newest first. The in-app "What's new" page is generated from
+this file by `tools/build.py` — add each release here, newest at the top, as `## vX.Y — Title (Month Year)`.
+
 ## v17.0 — New brand & redesign (December 2026)
 
 A complete visual overhaul under the **Kothari Jain & Associates** brand. Every tool
@@ -233,11 +236,6 @@ honest offline notices (no fake tools, ever).
 **Testing:** ground-truth corpus + automated quality scoring
 (`engine/tests/`). 18 tests, mean score ≈ 99/100; 120-page statement → 2,850
 rows in ~42 s.
-
-# ProPDF — Changelog
-
-All notable changes to ProPDF, newest first. ProPDF is a 100% local, DPDP-aligned
-PDF suite by **Kothari Jain & Associates**.
 
 ## v10.6 — PDF → Excel for any bank statement + password prompt
 - **PDF → Excel** rebuilt to handle almost any statement layout — fully ruled

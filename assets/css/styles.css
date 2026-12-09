@@ -441,11 +441,28 @@ input[type="checkbox"], input[type="radio"], input[type="range"] { accent-color:
 
 /* ---------- changelog ---------- */
 .cl-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
-.cl-ver { font-weight: 800; font-size: 13px; color: #fff; background: var(--grad); padding: 4px 13px; border-radius: 999px; box-shadow: var(--shadow-sm); }
+.cl-ver { font-weight: 800; font-size: 13px; color: #fff; background: var(--brand); padding: 3px 11px; border-radius: 999px; }
 .cl-title { font-weight: 700; font-size: 16.5px; }
 .cl-list { margin: 0; padding-left: 20px; }
 .cl-list li { margin: 6px 0; font-size: 14px; color: var(--text); line-height: 1.5; }
 
+
+/* ---------- What's new (generated from CHANGELOG.md) ---------- */
+.cl-rel { padding: 0; overflow: hidden; }
+.cl-rel > summary.cl-head { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 16px 20px; margin: 0; }
+.cl-rel > summary::-webkit-details-marker { display: none; }
+.cl-rel > summary::after { content: ""; margin-left: auto; width: 9px; height: 9px; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: rotate(45deg); transition: transform var(--speed); }
+.cl-rel[open] > summary::after { transform: rotate(-135deg); }
+.cl-rel > summary:hover .cl-title { color: var(--brand); }
+.cl-current { border-color: color-mix(in srgb, var(--brand) 40%, var(--border)); }
+.cl-date { font-size: 13px; font-weight: 600; color: var(--text-muted); }
+.cl-body { padding: 0 20px 18px; border-top: 1px solid var(--border); font-size: 14.5px; line-height: 1.6; }
+.cl-body h4 { margin: 16px 0 6px; font-size: 14.5px; font-weight: 700; }
+.cl-body p { margin: 12px 0 0; }
+.cl-body ul { margin: 10px 0 0; padding-left: 20px; }
+.cl-body li { margin: 5px 0; }
+.cl-body li::marker { color: var(--brand); }
+@media (max-width: 560px) { .cl-rel > summary.cl-head { padding: 14px; gap: 8px; } .cl-body { padding: 0 14px 14px; } .cl-title { font-size: 15px; } }
 
 /* ---------- v10: redact ---------- */
 .redact-viewer { display: block; margin-top: 14px; max-height: 80vh; overflow: auto; padding: 6px; background: var(--glass-2); border: 1px solid var(--glass-brd); border-radius: 14px; }

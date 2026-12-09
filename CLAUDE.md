@@ -29,7 +29,7 @@ from Claude web chat: clone → branch/commit → test → push to `main` (Pages
 Library files belong **only** in `lib/` — never copy them to the repo root.
 
 ## Rules when changing the app
-1. **Version bump:** `App.VERSION` in `ProPDF.html` **and** `assets/js/app.js` must equal `version.json` → `"version"`. Add a CHANGELOG.md entry.
+1. **Version bump:** `App.VERSION` in `assets/js/app.js` must equal `version.json` → `"version"`. Add a CHANGELOG.md entry at the top (`## vX.Y — Title (Month Year)`, plain-language bullets) — the in-app "What's new" page is generated from it by `tools/build.py`, so always run the build after editing CHANGELOG.md. Never hand-edit the `@@CHANGELOG` block in app.js.
 2. Everything runs locally in the browser — no uploads, no telemetry, no fake/placeholder tools.
 3. Keep every file < 25 MB (GitHub web limit) and < 100 MB (hard limit).
 4. This repo is **public**: never commit client PDFs, statements, signatures/stamps or converted outputs.
