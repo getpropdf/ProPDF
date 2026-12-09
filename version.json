@@ -1,5 +1,5 @@
 {
-  "version": "v16.0",
-  "notes": "New: Remove Background (Image Tools). Stamps & signatures: paper becomes fully transparent, ink stays crisp in its true colour, upscaled for sharp edges. Photos of people & objects: local AI model (RMBG-1.4). Pick-background eyedropper, Keep/Erase brush, one-click send to Sign / Stamp.",
+  "version": "v17.0",
+  "notes": "Brand-new look: Kothari Jain & Associates brand, cleaner icons, dark mode, a proper phone menu, and every tool now has its own link (the Back button works). All tools work exactly as before.",
   "analytics": ""
 }

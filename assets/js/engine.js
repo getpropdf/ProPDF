@@ -72,24 +72,15 @@
       var theme = document.getElementById("themeBtn");
       var host = theme ? theme.parentNode : document.querySelector(".topbar");
       if (!host) return;
-      pill = el("span", { id: "enginePill" });
-      pill.style.cssText = "font-size:11px;padding:3px 10px;border-radius:999px;margin-right:8px;cursor:pointer;white-space:nowrap;align-self:center;";
+      pill = el("button", { id: "enginePill", type: "button", class: "engine-pill" });
       host.insertBefore(pill, theme || host.firstChild);
       pill.onclick = function () { Engine.probe().then(function (ok) { P.toast(ok ? "ProPDF Power Pack connected." : "Power Pack not detected — the browser tools all work without it.", !ok); }); };
     }
-    if (Engine.available) {
-      pill.textContent = "⚡ Power Pack: on";
-      pill.title = "ProPDF Engine connected (local-only, 127.0.0.1). High-quality conversions active.";
-      pill.style.background = "rgba(46,160,67,.15)";
-      pill.style.color = "#2ea043";
-      pill.style.border = "1px solid rgba(46,160,67,.4)";
-    } else {
-      pill.textContent = "Power Pack: off";
-      pill.title = "Optional local Power Pack not detected — every standard tool works right here in your browser. Offices can enable extras (Office→PDF, AES-256, repair, searchable OCR) via the engine folder in the download.";
-      pill.style.background = "rgba(140,150,160,.12)";
-      pill.style.color = "var(--muted, #8b949e)";
-      pill.style.border = "1px solid rgba(140,150,160,.35)";
-    }
+    /* The pill is shown only when the optional local Power Pack is running —
+       web visitors never need it, so "off" is simply not displayed. */
+    pill.hidden = !Engine.available;
+    pill.textContent = "⚡ Power Pack on";
+    pill.title = "ProPDF Engine connected (local-only, 127.0.0.1). High-quality conversions active.";
   }
 
   /* ---------------- shared UI helpers ---------------- */

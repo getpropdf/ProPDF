@@ -1,5 +1,35 @@
 # Changelog
 
+## v17.0 — New brand & redesign (December 2026)
+
+A complete visual overhaul under the **Kothari Jain & Associates** brand. Every tool
+works exactly as before — all 22 browser tools were run before and after the change
+with the same files and produced the same results.
+
+**Look & feel**
+- New ProPDF logo, "Pro Blue" colour system (echoing the CA India blue, with a saffron
+  accent and a tricolour hairline in the footer) and the Plus Jakarta Sans typeface,
+  bundled with the app so it works offline.
+- Emoji replaced by one consistent outline icon set, colour-coded by tool group.
+- Cleaner, flatter cards and panels; refined light and dark themes (dark follows your
+  system setting on first visit).
+- Firm identity in the header and footer: Kothari Jain & Associates, Chartered
+  Accountants, FRN 113041W, prepared by CA Shubham Kothari. A slot for the official
+  CA India logo appears automatically once `assets/img/ca-india-logo.png` is added.
+
+**Easier to use**
+- Every tool has its own link (e.g. `…/ProPDF.html#/pdf2excel`) — the browser and phone
+  Back button now return to the tool list instead of leaving the site, and you can share
+  a direct link to one tool.
+- Phones: no more sideways scrolling; a ☰ menu opens the full tool list; two compact
+  cards per row; a shorter banner.
+- New "Popular" row (PDF → Excel, Merge, Compress, Sign/Stamp, Split, Remove Background).
+- Smarter search: finds tools by what you want to do ("bank statement", "signature",
+  "reduce size"); press `/` to search and Enter to open the first match.
+- Keyboard and screen-reader friendly: every tool card and menu item can be reached with
+  Tab, with a visible focus ring; "Skip to tools" link; labelled buttons.
+- The "Power Pack" badge now appears only when the optional local engine is running.
+
 ## v16.0 — Remove Background (December 2026)
 
 New tool under **Image Tools → Remove Background**: make a transparent PNG of a
