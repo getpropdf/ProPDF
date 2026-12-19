@@ -15,7 +15,7 @@ from Claude web chat: clone → branch/commit → test → push to `main` (Pages
 | `assets/img/` | `propdf-mark.svg` (logo), `ca-india-logo.png` (official CA logo — supplied by the firm; header/footer hide it if absent) |
 | `lib/fonts/` | Plus Jakarta Sans (OFL), vendored so the app works offline |
 | `docs/BRAND_GUIDELINES.md` | Brand system: colours, type, logo + CA-logo rules, voice. Follow it for any UI change |
-| `assets/js/xtract.js` | PDF → Excel engine (authoritative; logical-row reconstruction, statements, two-sided blocks, OOXML writer) |
+| `assets/js/xtract.js` | PDF → Excel engine v18 "faithful layout": any PDF (text or OCR) → tables, columns, rows, formatting, checks, OOXML writer |
 | `assets/js/overlay.js` | "Sign / Stamp / Overlay" multi-element editor |
 | `assets/js/bgremove.js` | "Remove Background" (Image Tools): ink mode + RMBG-1.4 photo mode |
 | `assets/js/engine.js` | Bridge to the optional local Python engine |
@@ -46,6 +46,9 @@ python3 engine/tests/make_multiline_corpus.py                 # 9 synthetic doc 
 python3 engine/tests/make_corpus.py && python3 engine/tests/run_tests.py   # Python engine tests
 # Real-browser: npm i @sparticuz/chromium@131 puppeteer-core@23, serve repo root with a static server
 ```
+PDF → Excel (v18 engine): the synthetic corpus, browser converter, scorer and UI test live in
+`engine/tests/xtract/` (see its README). Re-run all of it after any change to `assets/js/xtract.js`:
+the bar is that every text PDF scores 100% and every number on the scans is read correctly.
 Tool regression harness (v17 redesign): serve old and new checkouts on two ports, generate sample files
 (3-page text PDF, 2-page PDF, PNG stamp, CSV) and, per tool with a fresh page load, upload files, click the
 first primary `.btn`, and record downloads (hook `HTMLAnchorElement.prototype.click`), `.result` text and page

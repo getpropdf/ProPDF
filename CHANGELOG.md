@@ -3,6 +3,46 @@
 All notable changes to ProPDF, newest first. The in-app "What's new" page is generated from
 this file by `tools/build.py` — add each release here, newest at the top, as `## vX.Y — Title (Month Year)`.
 
+## v18.0 — PDF to Excel, rebuilt for any PDF (December 2026)
+
+The PDF → Excel tool has been rebuilt from scratch. It no longer assumes every PDF is a
+bank statement: it reads the page the way you see it and copies it into Excel as it looks.
+
+**Works on any kind of PDF**
+- Ledgers (including two-sided Debit / Credit ledgers), Tally and other accounting reports,
+  bank statements, invoices, trial balances, balance sheets, P&L accounts, lists of names,
+  plain-text pages, and old printer-style reports made of dashes.
+- Finds the table, its columns and its rows on its own — from ruled lines where they exist,
+  otherwise from the gaps between columns. Narrow columns and columns nested inside each
+  other (as in a trial balance) are kept apart.
+- Headings, report titles, addresses and notes above or below the table are kept in their
+  place; centred titles stay centred across the table.
+- Long entries that wrap onto two or three lines stay in one row. Tables that run over many
+  pages become one continuous sheet, without the repeated page headers and page numbers
+  (or choose one sheet per page).
+
+**Looks like the PDF**
+- Bold and italic text, borders (thin, thick and double underlines under totals), shading,
+  alignment, column widths and wrapped text are copied across.
+- Amounts become real numbers in the same style as the PDF — Indian (1,25,000.00) or
+  international (125,000.00), with Dr / Cr, brackets or minus signs. Dates become real Excel
+  dates in the same format. Codes with leading zeros stay as typed.
+
+**Checks the numbers for you**
+- Column totals are checked, and a total that adds up is written as a live SUM formula.
+- Running balances in statements and ledgers are checked row by row.
+- Anything that doesn't add up is highlighted, and a "Conversion Info" sheet lists what was
+  found and any cells worth a second look.
+
+**Scanned PDFs**
+- Scanned pages are read with OCR automatically. Every number is read a second time with a
+  numbers-only reader and the two readings are compared; common misreads (such as "Jrnl"
+  read as "Irnl") are corrected and flagged.
+
+Tested on more than 30 different PDF layouts, text and scanned (including a 40-page,
+1,900-row statement that converts in about a second), with every cell compared against the
+original. All other tools were re-tested and work as before.
+
 ## v17.0 — New brand & redesign (December 2026)
 
 A complete visual overhaul under the **Kothari Jain & Associates** brand. Every tool

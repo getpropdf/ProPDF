@@ -1,5 +1,5 @@
 {
-  "version": "v17.0",
-  "notes": "Brand-new look: Kothari Jain & Associates brand, cleaner icons, dark mode, a proper phone menu, and every tool now has its own link (the Back button works). All tools work exactly as before.",
+  "version": "v18.0",
+  "notes": "PDF to Excel rebuilt: it now copies any PDF table into Excel the way it looks (ledgers, Tally reports, statements, invoices, lists, text), with formatting, checked totals and better reading of scanned pages.",
   "analytics": ""
 }

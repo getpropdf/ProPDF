@@ -404,8 +404,8 @@
   /* PDF -> Excel / CSV  (FLAGSHIP) — auto-OCR hybrid */
   P.registerTool({
     id: "pdf2excel", name: "PDF → Excel", emoji: "📊", group: "Convert from PDF", badge: "Flagship",
-    desc: "Smart table extraction to .xlsx / .csv.",
-    long: "Reconstructs tables the way the best converters do: it detects the table's ruled lines (rows and columns) and drops every word into its exact cell, so multi-line entries (like bank-statement transactions) stay in one row. Borderless tables fall back to smart whitespace detection. Choose one combined sheet or one sheet per page. If a page is scanned (no text), it automatically runs OCR first — no separate step needed.",
+    desc: "Any PDF table to a matching Excel sheet.",
+    long: "Turns any PDF into an Excel sheet that looks like the page: ledgers, Tally reports, bank statements, invoices, trial balances, lists of names, even pages with only text. Each word lands in its own cell, entries that wrap stay in one row, and bold text, borders, shading and number and date formats come across. Totals and running balances are checked for you. Scanned pages are read with OCR automatically.",
     render: function (panel) {
       var zone = P.fileZone({ accept: "application/pdf,.pdf", hint: "one PDF file (text or scanned)" });
       panel.appendChild(zone.el);
